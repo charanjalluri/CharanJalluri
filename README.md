@@ -91,10 +91,10 @@ Voice-biomarker health app prototype exploring anomaly detection in voice signal
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=charanjalluri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=charanjalluri&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=charanjalluri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://streak-stats.demolab.com/?user=charanjalluri&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charanjalluri&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=charanjalluri&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
